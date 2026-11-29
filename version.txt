@@ -2,11 +2,11 @@
   "signed": {
     "schema": 1,
     "product": "WANO",
-    "version": "5.0.0 Beta 6",
-    "sha256": "d99a00c100e23bb7f632f8d7989894b7492fb5f40b44e3bf3157f702c8700749",
-    "size": 252579170,
+    "version": "5.0.0 Beta 7",
+    "sha256": "c937d74770e9cf4c92c0786421d21aa5409c09f0cabd0511a564f5aa223c7260",
+    "size": 274829747,
     "url": "https://mdbcar-services-server1.tail2a4cdb.ts.net/wano.pyw"
   },
   "key_id": "68d2796ec02f987a",
-  "signature": "16BqdB5JboLyBBF+OxDEaP1xjzRoVWDemj6gTGk6Kl1FMh4SA7vuEdiU35UMsBNAE9qG7AXATK9PHLcNPSvwDA=="
+  "signature": "5Jd7wc+PNzJ5IeIBnrvTlTqT/luhzT4NZc6fejfJ8MVb6imqHqBx7QkSg3FAuG50iVivA0il16eBtZvrTLmNAg=="
 }

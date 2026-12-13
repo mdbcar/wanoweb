@@ -2,10 +2,10 @@
   "signed": {
     "schema": 1,
     "product": "WANO",
-    "version": "5.0.0 Beta 12",
-    "sha256": "5afb414c36f20475e9db54526469c21ed407115a7fb2c9bde39231d115d5eb40",
-    "notes": "What's new in WANO 5.0.0 Legacy Beta 12\n\nAirConnect and VidChat\n- AirConnect and VidChat now open fullscreen and take focus when launched from WANO or a notification. Restoring a floating call returns to fullscreen.\n- Fixed screen-sharing permissions and the screen/window picker, including starting a screen-sharing call before dialing.\n- Keep running after WANO closes is enabled by default. Existing installations enable it once for Beta 12, and changes to the toggle are remembered afterward.\n\nApp Store and Make apps\n- Added Productivity and Education categories to App Store, Make apps and the app catalog publishing tool.\n- Open an existing WAP in Make apps, edit its details, icon and content, choose a version, and save an updated WAP while keeping the app's identity.\n- Reopen Blockly workspaces for editing; edit HTML and Python entry files; replace Windows app content; and edit GIF, image, HTML and website screensavers.\n- Added numeric app versions and version details in App Store. Older packages without versions are treated as 1.0.0.\n- WANO automatically checks the signed app catalog for newer installed-app versions and asks whether to update through a WANO notification. Updates preserve app saved data and require matching signed package details.\n- Updated the publishing tool to create a versioned signed catalog for Beta 12 and a compatible catalog for older WANO releases.\n"
+    "version": "5.0.0 Beta 13",
+    "sha256": "c258df2a31228489873e26245844231259c486debdee412601cc30b48e7f9278",
+    "notes": "What's new in WANO 5.0.0 Legacy Beta 13\n\nStartup progress\n- Added a progress bar and percentage to the WANO logo splash screen for reading, verifying and unpacking included resources.\n- Added progress reporting for Story Mode's first-run resource preparation. The loading dots continue animating while unpacking runs.\n\nUpdate startup checks\n- Replaced the updater's fixed startup deadline with a progress check: startup times out only when the displayed percentage stays unchanged for more than 30 seconds.\n- Each change in the displayed percentage resets the timer. Startup can continue beyond the previous total time limit while progress changes.\n- Kept signed-update verification, immediate crash detection, automatic rollback and existing user-data protection.\n\nThe new timeout rule is part of Beta 13's updater. Earlier installed betas use their existing updater for the upgrade to Beta 13.\n"
   },
   "key_id": "68d2796ec02f987a",
-  "signature": "IiOWqY6drtlwgtk3+Ec4cCXf+FdtEg68BEzxzT+TOGdqR89RzSvOauUDbEvWdAcIeq1t7eRyaTCstAGA+O5tAw=="
+  "signature": "EUsokuOYkoZlRuFc/FzfXWslZ01ltXVDki7EBEWCTki6XKmf6TrOK2f/yUYHKTc5C76m9cZrhpXaRf7IwjfdCw=="
 }
